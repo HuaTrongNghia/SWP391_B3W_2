@@ -1,3 +1,3 @@
 # DATABASE
 
-Script SQL Server (EquineCareDB) của HorseTrack. Script nằm ở nhánh `test-be` (và `deploy-be` khi deploy).
+Script tạo và cập nhật database SQL Server (EquineCareDB) của HorseTrack.
